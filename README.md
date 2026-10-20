@@ -298,13 +298,9 @@ sudo cat /var/log/harden-vps-<timestamp>.log
 This script draws on patterns and techniques from the following open-source projects:
 
 ### [vps-harden](https://github.com/ranjith-src/vps-harden) by ranjith-src
-The primary structural reference. The modular step layout, idempotency checks, SSH client IP detection logic, fail2ban jail configuration (UFW banaction, 3 retries, 3h ban), sysctl hardening parameters, auditd rule set, logwatch configuration, and unattended-upgrades handling are all adapted from this project.
-
 > License: MIT
 
 ### [wireguard-install](https://github.com/angristan/wireguard-install) by angristan
-The WireGuard installation and peer config generation approach. Specifically: the pattern for generating server and peer keypairs with `wg genkey`/`wg pubkey`, using `wg genpsk` for preshared keys, the `wg0.conf` server config structure with iptables PostUp/PostDown masquerade rules, the client `.conf` file layout, QR code generation via `qrencode`, and the `wg-quick@wg0` systemd service pattern.
-
 > License: MIT
 
 ---
